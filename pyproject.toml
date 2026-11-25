@@ -9,10 +9,10 @@ description = "A label-free, model-agnostic validity-and-monitoring layer for de
 readme = "README.md"
 license = {text = "MIT"}
 authors = [
-    {name = "Abhishek Thakur", email = "a.thakur5690@gmail.com"}
+    {name = "Abhishek Thakur", email = "a.thakur949@outlook.com"}
 ]
 maintainers = [
-    {name = "Abhishek Thakur", email = "a.thakur5690@gmail.com"}
+    {name = "Abhishek Thakur", email = "a.thakur949@outlook.com"}
 ]
 keywords = [
     "digital-pathology",

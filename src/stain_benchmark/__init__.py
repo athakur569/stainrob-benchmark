@@ -10,7 +10,7 @@ Institution: Harrisburg University of Science and Technology
 
 __version__ = "0.1.0"
 __author__ = "Abhishek Thakur"
-__email__ = "a.thakur5690@gmail.com"
+__email__ = "a.thakur949@outlook.com"
 
 __all__ = [
     "__version__",
