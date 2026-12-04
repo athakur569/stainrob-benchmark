@@ -74,6 +74,7 @@ commit, the slide file list; `doses.txt` lists the 17 doses with their committed
 | D1 to D14, **after a result**: each monitor's own rates with intervals from the same draws (descriptive); pool-class counts over gate-passing runs (ER's readings not rerun) | `docs/tcga/deviations.md` | `021a79d19482e87f669e0c957469ba99c1fe6ff7` | 2026-11-14T10:49:31-05:00 | `eef5c22a50c41557e064029ae165ecc1e970a94674bf180caac1020dcd7e5803` |
 | The run's record (D14): d14a_run.sh added | `docs/tcga/run/README.md` | `021a79d19482e87f669e0c957469ba99c1fe6ff7` | 2026-11-14T10:49:31-05:00 | `ad551398e744391c5b836b951da4834b31f9a51f057c0da8c160071abbdae73b` |
 | D14(a)'s check: both arms' replays reproduce the committed intervals and p-values; only the Virchow arm's pool-class count differs, as D14(b) intends | `docs/tcga/run/d14a_check.txt` | `07bf9184b954e7ee291ce009c2d39e2209b98282` | 2026-11-14T10:56:27-05:00 | `f0ea52e67de825155ea5eb7e4ccf90436257a26ed087993d9e60968c1622186e` |
+| D1 to D15, recorded **after the results** at the author's decision of 4 Dec: S1's standardisation and projection fitted on each arm's own training slides, a change made on 7 Nov in `59020cb`, before any model was trained or monitor run (only the Virchow arm affected; nothing rerun, no number changes) | `docs/tcga/deviations.md` | `81c7de7c0a5d428648c560d1621d0259529da907` | 2026-12-04T18:10:19-05:00 | `73c57d50867aa94e7aeba34adf31fcb314acaff0eb43c23b7452af970ef9e701` |
 
 ## Batch files (fixed by D1, generated before any monitor run)
 
