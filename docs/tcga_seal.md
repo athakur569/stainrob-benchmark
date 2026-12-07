@@ -121,3 +121,40 @@ is sealed here when it locks.
 | `data/tcga_brca/design_her2/batches_virchow.csv` (Virchow arm, AO removed before drawing) | `ea6ea1fc383ac9621adc0c896dc0e73c5350a8a6` | 2026-11-18T11:13:23-05:00 | `63889bd3a5aa7d7f7b264697b832911f456f5a10633b3fe4cd918c19f6531e5a` |
 | `data/tcga_brca/design_her2/batches_tss.csv` (per-site batches, ResNet-50 arm) | `ea6ea1fc383ac9621adc0c896dc0e73c5350a8a6` | 2026-11-18T11:13:23-05:00 | `06039b524b4ffe4c509ad1c7ea0cdd683eabc3e0b498e211198e6859362ed754` |
 | `data/tcga_brca/design_her2/batches_tss_virchow.csv` (per-site batches, Virchow arm) | `ea6ea1fc383ac9621adc0c896dc0e73c5350a8a6` | 2026-11-18T11:13:23-05:00 | `77704280daaab5671340c9f2703e97e4b0746fef6ce7f71420aeb740c4a240ce` |
+
+## TP53 and PRAD Gleason plans (locked 7 Dec 2026)
+
+The TP53 plan (TP53 in BRCA and UCEC) and the PRAD Gleason plan were locked by the author on 7 Dec 2026, by one commit
+on branch `tcga`. Each locked file is its lock-ready draft of 6 Dec with the title and the status paragraph changed;
+the status paragraph names the draft and its hash. The label-free design files each plan fixes are sealed with it, and
+each plan's text gives the same hashes. The author registers both plans on OSF, embargoed, as for ER; the registrations
+are added here when they are made. Changes after the lock are numbered deviations on branch `tcga`, each sealed here
+when it is made.
+
+| File (on branch `tcga`) | Commit | Committed | SHA-256 of the file at that commit |
+|---|---|---|---|
+| `docs/tcga/tp53_plan.md` (the locked TP53 plan) | `92a1781af88ee12439c17669dea527b3e1b89c04` | 2026-12-07T11:40:08-05:00 | `a7b4a4616d2a73886ffe30ba13ab7ed17a24d280471a3dad972e43ced82329ae` |
+| `docs/tcga/prad_plan.md` (the locked PRAD Gleason plan) | `92a1781af88ee12439c17669dea527b3e1b89c04` | 2026-12-07T11:40:08-05:00 | `4e14567fb28c1e91c58bec21fdbfe9be0cef6e611f1a5ef584a574b200069237` |
+| `data/tcga_brca/design_tp53/patients.csv` (each patient's site, pool and role; no label) | `92a1781af88ee12439c17669dea527b3e1b89c04` | 2026-12-07T11:40:08-05:00 | `770c3f41ee828ccd39184c8428a5bfd7d154d1daee3ca09ecbb503be5b5c45f9` |
+| `data/tcga_brca/design_tp53/pools.csv` (site → held-out pool) | `92a1781af88ee12439c17669dea527b3e1b89c04` | 2026-12-07T11:40:08-05:00 | `784262e0f44004cfb97929104691dcda4160463bf49dff18a06ea69792409616` |
+| `data/tcga_brca/design_tp53/halvings.csv` (the halvings of the in-domain role, within TP53 class) | `92a1781af88ee12439c17669dea527b3e1b89c04` | 2026-12-07T11:40:08-05:00 | `f3e3febef89d8d5bff1f8098f9808f0e73279ffc9c521bb0734f81b433558f15` |
+| `data/tcga_brca/design_tp53/batches.csv` (ResNet-50 arm) | `92a1781af88ee12439c17669dea527b3e1b89c04` | 2026-12-07T11:40:08-05:00 | `0ebd18c33be92b3b210069030d3601d08191cd6a09d3b3344ff1f291ade6f9af` |
+| `data/tcga_brca/design_tp53/batches_virchow.csv` (Virchow arm) | `92a1781af88ee12439c17669dea527b3e1b89c04` | 2026-12-07T11:40:08-05:00 | `6931047b6782770b76198fd74aa8c87fe926a8bab7dc9bcd28101102eacd3ac1` |
+| `data/tcga_brca/design_tp53/batches_tss.csv` (per-site batches, ResNet-50 arm) | `92a1781af88ee12439c17669dea527b3e1b89c04` | 2026-12-07T11:40:08-05:00 | `52aad23e27c148939281800b3984ae6463eda37713fb539f2c75f7728ef26a0b` |
+| `data/tcga_brca/design_tp53/batches_tss_virchow.csv` (per-site batches, Virchow arm) | `92a1781af88ee12439c17669dea527b3e1b89c04` | 2026-12-07T11:40:08-05:00 | `2b29a26b16ecc9e751f2388ea640e0b790e4fe710d8b245db9c275753d6a7bbd` |
+| `data/tcga_ucec/design_tp53/patients.csv` (each patient's site, pool and role; no label) | `92a1781af88ee12439c17669dea527b3e1b89c04` | 2026-12-07T11:40:08-05:00 | `97c38f41016f700fa1d15bbd00d0231ae422813ebd537b4bb67d1264c4be05e4` |
+| `data/tcga_ucec/design_tp53/pools.csv` (site → held-out pool) | `92a1781af88ee12439c17669dea527b3e1b89c04` | 2026-12-07T11:40:08-05:00 | `bb8fc302efbb487b7d66101e9fe62003ac0da7e2ff43d19865ae65edee66e144` |
+| `data/tcga_ucec/design_tp53/halvings.csv` (the halvings of the in-domain role, within TP53 class) | `92a1781af88ee12439c17669dea527b3e1b89c04` | 2026-12-07T11:40:08-05:00 | `c9fa76c86dac230cea3996458a6abf2115127d510ab0e53e607f66bdde9d97ad` |
+| `data/tcga_ucec/design_tp53/batches.csv` (ResNet-50 arm) | `92a1781af88ee12439c17669dea527b3e1b89c04` | 2026-12-07T11:40:08-05:00 | `572fa65cc7050958a910177b1d53fd986e3b3116d931693ec733d6957f4bae4c` |
+| `data/tcga_ucec/design_tp53/batches_virchow.csv` (Virchow arm) | `92a1781af88ee12439c17669dea527b3e1b89c04` | 2026-12-07T11:40:08-05:00 | `6d4ddc7f922669d7e8492e01487ee0dc5b70d9d89d17669f157aa367babf3a57` |
+| `data/tcga_ucec/design_tp53/batches_tss.csv` (per-site batches, ResNet-50 arm) | `92a1781af88ee12439c17669dea527b3e1b89c04` | 2026-12-07T11:40:08-05:00 | `9a88fb8db1f2c32e73a6eef8c9e4087c125b8889424cab330e21fca0435ec748` |
+| `data/tcga_ucec/design_tp53/batches_tss_virchow.csv` (per-site batches, Virchow arm) | `92a1781af88ee12439c17669dea527b3e1b89c04` | 2026-12-07T11:40:08-05:00 | `4ce19564a7cb237108bec80fdb0313076b7604eeb93a9a2f7065a30a042cacdb` |
+| `data/tcga_prad/design_gleason/patients.csv` (each patient's site, pool and role; no label) | `92a1781af88ee12439c17669dea527b3e1b89c04` | 2026-12-07T11:40:08-05:00 | `9e182f65c7aada2983b0f6e0898e504b0787075f5049b3fa8a9c54def6ffee85` |
+| `data/tcga_prad/design_gleason/pools.csv` (site → held-out pool) | `92a1781af88ee12439c17669dea527b3e1b89c04` | 2026-12-07T11:40:08-05:00 | `2d32247661010ac8e1d30e4ce4697b029b9921b15936e5b6d746a53b96543536` |
+| `data/tcga_prad/design_gleason/halvings.csv` (the halvings of the in-domain role, within Gleason class) | `92a1781af88ee12439c17669dea527b3e1b89c04` | 2026-12-07T11:40:08-05:00 | `d8f7aa45c0b216cb731d808453e7c088d945a4038acf5b1a0bc2c11ca405f7f7` |
+| `data/tcga_prad/design_gleason/batches.csv` (ResNet-50 arm) | `92a1781af88ee12439c17669dea527b3e1b89c04` | 2026-12-07T11:40:08-05:00 | `20da35ea1289004015adb6a065e47f1da694efc607544e6091b6678d437f07e1` |
+| `data/tcga_prad/design_gleason/batches_virchow.csv` (Virchow arm) | `92a1781af88ee12439c17669dea527b3e1b89c04` | 2026-12-07T11:40:08-05:00 | `66b7a371ac3cf31cd24369cd5f0ec07b530ea48fa60f8d684045ed3c444c34f0` |
+| `data/tcga_prad/design_gleason/batches_tss.csv` (per-site batches, ResNet-50 arm) | `92a1781af88ee12439c17669dea527b3e1b89c04` | 2026-12-07T11:40:08-05:00 | `10d651cda2095121bdb624e812f96364f7825b7744d263e2830df16d663f8055` |
+| `data/tcga_prad/design_gleason/batches_tss_virchow.csv` (per-site batches, Virchow arm) | `92a1781af88ee12439c17669dea527b3e1b89c04` | 2026-12-07T11:40:08-05:00 | `10d651cda2095121bdb624e812f96364f7825b7744d263e2830df16d663f8055` |
+
+Check: `git show <commit>:<path> | sha256sum`.
