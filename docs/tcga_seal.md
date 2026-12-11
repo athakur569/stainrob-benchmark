@@ -187,10 +187,13 @@ reference to the PRAD plan's file name, from `prad_plan_DRAFT.md` to `prad_plan.
 
 D1 of each plan was committed on 7 Dec, after the lock and before either plan's OSF registration, and is sealed here
 with the TP53 registration.
+TP53 D2 was committed on 11 Dec, after the final TP53 models were trained and before any TP53 result, and is sealed
+here the same day (row added 11 Dec 2026).
 
 | Entry | File | Commit | Committed | SHA-256 of the file at that commit |
 |---|---|---|---|---|
 | TP53 D1, a clarification: ER's histology-standardised real-pool reading does not carry to this plan; the power note's figures, where §13.3 governs; written before any TP53 result | `docs/tcga/tp53_deviations.md` | `8341694777b0f193e05a2ccc2e5ff31a0694a5d2` | 2026-12-07T12:04:31-05:00 | `5b6eba33fa043319ea618220ae86ba853ec0f851f1056fa5dc094c63fb7bbe12` |
 | PRAD D1, a clarification: the power note's figures, where §13.3 governs; ER's histology-standardised real-pool reading does not carry to this plan; written before any PRAD result | `docs/tcga/prad_deviations.md` | `8341694777b0f193e05a2ccc2e5ff31a0694a5d2` | 2026-12-07T12:04:31-05:00 | `52bd02491be262a848ec569cd084cb7156ecf3c18525bb684b2dff5311a5b699` |
+| TP53 D2, a deviation and a clarification, written before any TP53 result: the exactly paired view of doses that QC empties in part, carried for each arm, descriptive only, with the removed slides' TP53-class mix; the label of UCEC's Virchow primary, a direct replication | `docs/tcga/tp53_deviations.md` | `b0286e429b5a9efcff9b40c50892664c01d9455f` | 2026-12-11T08:25:34-05:00 | `e8b8b2fcad8132c17aa73ecf70be9cf43e2cda858be87513d28fd31d3f5dcb72` |
 
 Check: `git show <commit>:<path> | sha256sum`.
