@@ -158,3 +158,39 @@ when it is made.
 | `data/tcga_prad/design_gleason/batches_tss_virchow.csv` (per-site batches, Virchow arm) | `92a1781af88ee12439c17669dea527b3e1b89c04` | 2026-12-07T11:40:08-05:00 | `10d651cda2095121bdb624e812f96364f7825b7744d263e2830df16d663f8055` |
 
 Check: `git show <commit>:<path> | sha256sum`.
+
+## TP53 OSF registration (added 10 Dec 2026)
+
+The locked TP53 plan is registered on OSF with the OSF Preregistration template: **https://osf.io/jxzq8**, submitted on
+10 Dec 2026 and embargoed until 2028-05-07. The PRAD Gleason plan's registration is added here when it is made. The
+five attached files:
+
+| Attached file | SHA-256 |
+|---|---|
+| `plan.md` (the locked TP53 plan, identical to `docs/tcga/tp53_plan.md` above) | `a7b4a4616d2a73886ffe30ba13ab7ed17a24d280471a3dad972e43ced82329ae` |
+| `plan.pdf` (a rendering of `plan.md`) | `222ade0f521da4e7248e7cf794da79f9b31ed5cbef77e15700c76b49ef86d090` |
+| `seal.txt` (the upload set's seal record) | `c1e739f9cfba00b8590d52f793e77a9e2aa42d54d3b0dcc0c6ab47ffd830e2f2` |
+| `design_files.zip` (the 14 TP53 design files above, named `brca_design_<file>.csv` and `ucec_design_<file>.csv`) | `80d5dfc1a62ba80693f8d364d9f5d7ac5dfa83a853baaa859c516c1149634751` |
+| `slides_and_doses.zip` (each cohort's slide table and GDC file manifest, and `doses.txt`) | `ce93eee8ee9ce9fc2dbdca41c7dff233eb4bb94aa35b889d84340da284a2cc0c` |
+
+As for ER, OSF allowed five files, so the design files and the slide and dose lists were attached as two archives.
+Both archives were extracted on 10 Dec: the 14 design files are byte-identical to the files sealed above, and all 19
+members of both archives match the SHA-256 listed in `seal.txt`. The slide tables carry no label (slide, patient, site,
+scanner and header fields, and the role); `doses.txt` lists each cohort's doses with their committed strengths (BRCA
+17, UCEC 20).
+
+A correction to the section above: besides the title and the status paragraph, the TP53 lock changed the plan's one
+reference to the PRAD plan's file name, from `prad_plan_DRAFT.md` to `prad_plan.md`. The plan's status paragraph and
+`seal.txt` state this; nothing else differs from the draft.
+
+## TP53 and PRAD deviations and clarifications (on branch `tcga`; added 10 Dec 2026)
+
+D1 of each plan was committed on 7 Dec, after the lock and before either plan's OSF registration, and is sealed here
+with the TP53 registration.
+
+| Entry | File | Commit | Committed | SHA-256 of the file at that commit |
+|---|---|---|---|---|
+| TP53 D1, a clarification: ER's histology-standardised real-pool reading does not carry to this plan; the power note's figures, where §13.3 governs; written before any TP53 result | `docs/tcga/tp53_deviations.md` | `8341694777b0f193e05a2ccc2e5ff31a0694a5d2` | 2026-12-07T12:04:31-05:00 | `5b6eba33fa043319ea618220ae86ba853ec0f851f1056fa5dc094c63fb7bbe12` |
+| PRAD D1, a clarification: the power note's figures, where §13.3 governs; ER's histology-standardised real-pool reading does not carry to this plan; written before any PRAD result | `docs/tcga/prad_deviations.md` | `8341694777b0f193e05a2ccc2e5ff31a0694a5d2` | 2026-12-07T12:04:31-05:00 | `52bd02491be262a848ec569cd084cb7156ecf3c18525bb684b2dff5311a5b699` |
+
+Check: `git show <commit>:<path> | sha256sum`.
